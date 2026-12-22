@@ -9,40 +9,69 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K8XV83TT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
 
 <body>
 
     <!-- Navigation Bar -->
     <header class="navbar">
-
         <a href="#home" class="logo">
-            Sippora
+            SIPPORA
             <span>COFFEE • CONNECT • RELAX</span>
         </a>
+        <p class="navbar-hint">Tap the <strong>+</strong> magic menu</p>
+    </header>
 
-        <nav class="nav-links" id="navLinks">
-
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#menu">Coffee Menu</a>
-            <a href="#culture">Coffee Culture</a>
-            <a href="#story">Our Story</a>
-            <a href="#faq">FAQs</a>
-
-            <a href="#menu" class="nav-btn">
-                Explore Menu
-            </a>
-
-        </nav>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            ☰
+    <!-- SIPPORA MAGIC RADIAL MENU -->
+    <nav class="radial-menu" id="radialMenu" aria-label="Sippora navigation">
+        <button class="radial-toggle" id="radialToggle" type="button"
+                aria-label="Open navigation" aria-expanded="false" aria-controls="radialItems">
+            <span class="toggle-icon" aria-hidden="true">+</span>
         </button>
 
-    </header>
+        <div class="radial-items" id="radialItems">
+            <a href="#home" class="radial-item" style="--i:0; --clr:#ffe600" aria-label="Home">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+                <small>Home</small>
+            </a>
+            <a href="#about" class="radial-item" style="--i:1; --clr:#00e676" aria-label="About Us">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+                <small>About Us</small>
+            </a>
+            <a href="#menu" class="radial-item" style="--i:2; --clr:#ff00e5" aria-label="Coffee Menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M7 3v3M11 3v3"/></svg>
+                <small>Coffee Menu</small>
+            </a>
+            <a href="#contact" class="radial-item" style="--i:3; --clr:#00b0ff" aria-label="Contact">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <small>Contact</small>
+            </a>
+            <a href="#faqs" class="radial-item" style="--i:4; --clr:#ff9100" aria-label="FAQs">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12.5V14"/><path d="M12 17h.01"/></svg>
+                <small>FAQs</small>
+            </a>
+            <a href="#store" class="radial-item" style="--i:5; --clr:#b388ff" aria-label="Our Store">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V10l1.5-5h13L20 10v11"/><path d="M2.5 10a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 4 2"/><path d="M9 21v-6h6v6"/></svg>
+                <small>Our Store</small>
+            </a>
+            <a href="#culture" class="radial-item" style="--i:6; --clr:#00e5c7" aria-label="Coffee Culture">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m5 19 5-5 3 3 3-3 3 3"/></svg>
+                <small>Coffee Culture</small>
+            </a>
+            <a href="#menu" class="radial-item" style="--i:7; --clr:#ff2e7e" aria-label="Explore Menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+                <small>Explore</small>
+            </a>
+        </div>
+    </nav>
+    <!-- END RADIAL MENU -->
+
 
 
     <!-- SECTION 02: HERO BANNER -->
@@ -74,7 +103,7 @@
                     Explore Our Menu
                 </a>
 
-                <a href="#story" class="hero-btn secondary-btn">
+                <a href="#about" class="hero-btn secondary-btn">
                     Discover Our Story
                 </a>
 
@@ -180,7 +209,7 @@
 
 
                 <!-- CTA Button -->
-                <a href="#story" class="about-btn">
+                <a href="#about" class="about-btn">
                     Discover Our Story
                     <span>→</span>
                 </a>
@@ -543,7 +572,7 @@
                     <div class="culture-card-image">
 
                         <img
-                            src="PASTE_URL_FOR_Code_Generated_Image-2.webp"
+                            src="asset/Code_Generated_Image-2.webp"
                             alt="Friends enjoying coffee together at a cafe"
                         >
 
@@ -700,6 +729,41 @@
 
     </section>
 
+
+
+    <!-- SECTION 07: FAQs -->
+    <section class="faq-section" id="faqs">
+        <div class="faq-container">
+            <p class="section-subtitle">FAQs</p>
+            <h2>Good Questions, <span>Simple Answers</span></h2>
+            <details>
+                <summary>Where is Sippora?</summary>
+                <p>Sippora is a coffee shop in Chennai. Visit our store section above to see the space.</p>
+            </details>
+            <details>
+                <summary>What coffee can I try?</summary>
+                <p>From traditional South Indian filter coffee to espresso, cappuccino, latte and cold brew — explore the coffee menu above.</p>
+            </details>
+            <details>
+                <summary>Can I come with friends?</summary>
+                <p>Of course. Sippora is built around coffee, connection and relaxing moments together.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- SECTION 08: CONTACT -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <p class="section-subtitle">CONTACT</p>
+            <h2>Come Say Hello <span>Over Coffee</span></h2>
+            <p>Visit us in Chennai, explore the menu, and find your favourite coffee moment at Sippora.</p>
+            <a href="#menu" class="contact-btn">Explore Our Menu <span>→</span></a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>SIPPORA — COFFEE • CONNECT • RELAX</p>
+    </footer>
 
     <script src="script.js"></script>
 
